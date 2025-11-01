@@ -15,6 +15,8 @@ window.addEventListener("wheel", (e) => {
     inHorizontal = false;
   }
 
+  
+
   if (inHorizontal) {
     e.preventDefault();
 
