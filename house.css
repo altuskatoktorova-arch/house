@@ -1,0 +1,1727 @@
+body {
+  padding-top: 50px;
+  margin: 0;
+  font-family: Segoe UI;
+  overflow-x: hidden; /* горизонтальная прокрутка убрана */
+  overflow-y: scroll; /* вертикальная прокрутка включена */
+  background-color: #1E1E1E;
+}
+
+body::-webkit-scrollbar {
+  width: 0px; /* Chrome, Safari, Edge */
+  background: transparent; /* чтобы фон не был виден */
+}
+
+nav .logo {
+  margin-left: 75px; 
+  padding-bottom: 5px;
+  margin-right: 170px;
+}
+
+nav img {
+  padding-top: 10px;
+  width:85px;
+}
+
+nav a {
+  color: rgb(189, 185, 185);
+  text-decoration: none;
+  font-size: 13.5px;
+  /*padding-bottom: 10px;
+  margin-bottom: 10px;*/
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+.nav-icons {
+  display: flex;
+  gap: 14px;
+  padding-top: 6px;
+  font-size: 24px;   
+  color: #f6f1f1;
+  margin-bottom: 6px;
+  margin-left: 200px;
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.nav-icons .fa-whatsapp:hover {
+  color: #999696;
+  transform: scale(1.01);
+  box-shadow: 0 4px 12px rgba(31, 31, 31, 0.2);
+}
+
+.nav-icons .fa-instagram:hover {
+  color: #bebaba;
+  transform: scale(1.01);
+  box-shadow: 0 4px 12px rgba(31, 31, 31, 0.2);
+}
+
+.nav-icons .fa-youtube:hover {
+  color: #bebaba;
+  transform: scale(1.01);
+  box-shadow: 0 4px 12px rgba(31, 31, 31, 0.2);
+}
+
+
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  gap: 40px;
+  flex-direction: row; /* обычный порядок: слева текст, справа картинка */
+  padding-top:64px;
+  padding-top: 50px;
+  margin: 0;
+  font-family: Segoe UI;
+  background-color: #000000;
+  background: linear-gradient(to bottom, rgba(97, 114, 202, 0.649),  rgba(132, 150, 240, 0.512), rgba(188, 224, 244, 0.6), rgba(189, 189, 189, 0.6),  rgba(35, 35, 35, 0.6)),
+              url('https://optim.tildacdn.one/tild6638-6133-4536-a332-333936663461/-/format/webp/Rectangle_12.png.webp') no-repeat center center;
+  background-size: cover;
+  min-height: 100vh;
+  height: 1300px;
+  position: relative;
+  
+}
+
+main .right img {
+  width: 900px;
+  height: 1290px;
+  max-width: 100%;
+  height: auto;  
+  padding-top: 50px;
+}
+
+
+.image {
+  flex: 1;
+}
+
+.image img {
+  object-fit: cover;
+  transform-origin: left center;
+  transform: scale(1);
+  transition: transform 0.2s linear;
+}
+
+main .left {
+  padding: 20px;
+  padding-right: 10px;
+  padding-left: 50px;
+  margin-right: 0px;
+  border-radius: 12px;
+  color: rgba(240, 248, 255, 0.779);
+}
+
+main h1 {
+  font-weight: 400;
+  color: #fff;
+  font-size: 55px;
+  line-height: 1;
+}
+
+main .left p {
+  padding-top: 10px;
+  padding-left: 135px;
+  font-size: 20px;
+}
+
+.left button {
+  margin-left: 135px;
+  margin-top: 40px;
+  padding: 30px;
+  font-size: 20px;
+  color: rgb(50, 49, 49);
+  font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.left button:hover {
+  background-color:  #1E1E1E
+  ;
+  color: #fff;
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(31, 31, 31, 0.2);
+}
+
+.fa-arrow-right {
+  font-size: 14px;
+}
+
+.sdacha {
+  font-weight: bold;
+}
+
+.parkovka h2 {
+  font-size: 52px;
+  font-weight: 100;
+  color: #fff;
+  margin-top: 90px;
+  line-height: 1;
+  font-weight: 400;
+}
+
+.parkovka h3 {
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: normal;
+  margin-left: 135px;
+}
+
+.parkovka p {
+  color: #b0adad;
+}
+
+main::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 150px; /* высота "тумана" */
+  pointer-events: none;
+  background: linear-gradient(to top, rgba(29, 29, 29, 0.901),  rgba(56, 55, 55, 0.852),rgba(88, 85, 85, 0));
+}
+
+about {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  gap: 0px;
+  flex-direction: row; 
+}
+
+.about {
+  background-color: #1E1E1E;
+  margin-top: -30px;
+  padding-bottom: 50px;
+}
+
+.about img {
+  height: 370px;
+  width: 390px;
+  padding-top: 50px;
+  padding-left: 110px;
+  padding-right: 0.5px;
+}
+
+.about h3 {
+  margin-left: 110px;
+  color: #fff;
+  font-size: 30px;
+  font-weight: normal;
+  line-height: 30px;
+  margin-top: 20px;
+}
+
+.about p {
+  color: #b0adad;
+  margin-left: 110px;
+  font-size: 19px;
+  font-family: Segoe UI;
+}
+
+.security {
+  background-color: #1E1E1E;
+  margin-top: -30px;
+  padding-bottom: 40px;
+}
+
+.security img {
+  height: 330px;
+  width: 460px;
+  padding-top: 50px;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.security h3 {
+  margin-left: 50px;
+  color: #fff;
+  font-size: 30px;
+  font-weight: normal;
+  line-height: 30px;
+  margin-top: 20px;
+}
+
+.security p {
+  color: #b0adad;
+  margin-left: 50px;
+  font-size: 19px;
+  font-family: Segoe UI;
+}
+
+.territory {
+  background-color:  #1E1E1E;
+  margin-top: -30px;
+  padding-right: 110px;
+  padding-bottom: 50px;
+}
+
+.territory img {
+  height: 370px;
+  width: 390px;
+  padding-top: 50px;
+  padding-left: 0px;
+  padding-right: 0px;
+}
+
+.territory h3 {
+  margin-left: 0px;
+  color: #fff;
+  font-size: 30px;
+  font-weight: normal;
+  line-height: 30px;
+  margin-top: 20px;
+}
+
+.territory p {
+  color: #b0adad;
+  font-size: 19px;
+  font-family: Segoe UI;
+}
+
+.side {
+  background-color: #1E1E1E;
+  margin-top: -20px;
+  padding-top: -20px;
+}
+
+.carousel {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  transition: background-image 1s ease-in-out;
+  height: 640px;
+  width: 100%;    
+  max-width: 1350px;
+}
+
+
+.carousel-text {
+  color: #fff;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 50px;
+  margin-right: 10px;
+  margin-top: -15px;
+}
+
+  .carousel-text h2 {
+  font-size: 60px;
+  font-weight: 450;
+  line-height: 1.03;
+  margin-bottom: 450px;
+  margin-left: 10px;
+}
+
+  .carousel-text p {
+  font-size: 20px;
+  line-height: 1.2;
+  max-width: 400px;
+  margin-bottom: 415px;
+  margin-right: 500px;
+  color: #d9d3d3;
+}
+
+.controls {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 1200px;
+}
+
+.controls i {
+  color: #fff;
+  transition: transform 0.3s ease, color 0.3s ease;
+  font-size: 24px;
+}
+
+.controls button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  background: rgba(0, 0, 0, 0);
+  cursor: pointer;
+  border-radius: 5px;
+  height: 50px;
+  width: 50px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.controls i:hover {
+  color: #c0bebe;
+  transform: scale(1.01);
+  box-shadow: 0 4px 12px rgba(31, 31, 31, 0.2);
+}
+
+
+
+.free {
+  color: #fff;
+  display: inline-flex;
+  margin-top: -65px;
+  margin-left: 0px;
+  background-color: #1E1E1E;
+  padding-top: 90px;
+  padding-right: 110px;
+}
+
+.free h2 {
+  font-size: 50px;
+  font-weight: 400;
+  padding-left: 90px;
+  
+}
+
+.free span {
+  font-size: 20px;
+  font-weight: 400;
+  padding-left: 691px;
+  padding-top: 55px;
+  font-size: 18px;
+  line-height: 1.05;
+}
+
+.free button {
+  height: 50px;
+  width: 50px;
+  margin-top: 50px;
+  margin-right: -10px;
+  margin-left: 20px;
+ transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.free button:hover {
+  background-color:  #1E1E1E;
+  color: #fff;
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(31, 31, 31, 0.2);
+}
+
+
+.side {
+  background-color:     #1E1E1E
+  ;
+  display: flex;
+  justify-content: center; /* чтобы фото было по центру */
+  padding: 40px 0;
+  margin-bottom: 50px;
+}
+
+.photo-block {
+  position: relative;
+  display: inline-block;
+}
+
+.photo-block img {
+  display: block;
+  max-width: 1350px; /* ширина фото */
+  height: auto;
+}
+
+.sixteen2 {
+  text-align: center;
+  color: white;
+}
+
+.sixteen2 i {
+  font-size: 16px;
+  color: rgb(255, 255, 255); 
+  position: absolute;
+  top: 105px;   
+  left: 540px; 
+  background-color: #00000071;
+  border-radius: 1px;
+  padding-left: 91px;
+  padding-right: 91px;
+  padding-top: 12px;
+  padding-bottom: 25px;
+}
+
+
+
+.fifteen2 i {
+  font-size: 16px;
+  color: rgb(255, 255, 255); 
+  position: absolute;
+  top: 155px; 
+  left: 540px;   
+  background-color: #00000071;
+  border-radius: 1px;
+  padding-left: 91px;
+  padding-right: 91px;
+  padding-top: 12px;
+  padding-bottom: 25px;
+}
+
+.fourteen2 i {
+  font-size: 16px;
+  color: rgb(255, 255, 255); 
+  position: absolute;
+  top: 205px;    
+  left: 540px; 
+  background-color: #00000071;
+  border-radius: 1px;
+  padding-left: 91px;
+  padding-right: 91px;
+  padding-top: 12px;
+  padding-bottom: 25px;
+}
+
+.sixteen3 i {
+  font-size: 16px;
+  color: rgb(255, 255, 255); 
+  position: absolute;
+  top: 105px;   
+  left: 915px; 
+  background-color: #00000071;
+  border-radius: 1px;
+  padding-left: 91px;
+  padding-right: 91px;
+  padding-top: 12px;
+  padding-bottom: 25px;
+  /*clip-path: polygon(10% 100%, 90% 90%, 80% 100%, 20% 100%);*/
+}
+
+
+.busy {
+  position: absolute;
+  top: 40px;    
+  left: 22px; 
+  color:  #9ca8c6; 
+  font-size: 26px;
+}
+
+.flat {
+  position: absolute;
+  top: 40px;    
+  left: 60px; 
+  color: #9ca8c6; 
+  font-size: 18px;
+  line-height: 1;
+}
+
+/*
+.facade {
+   background: url("https://optim.tildacdn.one/tild3036-3964-4064-a163-383839383039/-/format/webp/image_24.jpg.webp") 
+              no-repeat center center;
+  background-size: cover;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 420px;
+  width: 100%;   
+  max-width: 1500px; 
+  margin-left: 85px;
+  margin-right: 85px;
+  margin-top: 290px;
+  padding-top: 700px;
+  position: relative;
+}*/
+
+.facade {
+  position: relative;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 420px;
+  width: 100%;
+  max-width: 1500px;
+  margin: 50px 85px 0 85px;
+  padding-top: 340px;
+  /*overflow: visible; /* позволяем выходить за границы */
+  z-index: 0;
+}
+
+.facade::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("https://optim.tildacdn.one/tild3036-3964-4064-a163-383839383039/-/format/webp/image_24.jpg.webp") 
+              no-repeat center center;
+  background-size: cover;
+  z-index: 0;
+  transform-origin: center center;
+  transition: transform 0.2s linear;
+  transform: scale(var(--zoom, 0.2));
+}
+
+
+.facade .left {
+  margin-top: -1500px;
+}
+
+.facade .left h1 {
+  margin-bottom: 290px;
+  padding-top: 100px;
+  padding-left: 5px;
+  margin-right: -100px;
+  font-weight: 430;
+  color: #fff;
+  font-size: 60px;
+  line-height: 1.05;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.facade .left p {
+  padding-left: 180px;
+  color: rgba(255, 255, 255, 0.779);
+  font-size: 19px;
+  line-height: 1.15;
+  padding-bottom: 80px;
+}
+
+.facade .right img {
+  width: 830px;
+  height: 1523px;
+  padding-right: 0px;
+  padding-bottom: 1100px;
+} 
+
+.side2 {
+  background-color: #1E1E1E;
+  display: flex;
+  justify-content: center;
+  margin-top: 700px;
+}
+
+/* контент поверх фона */
+.facade .left,
+.facade .right {
+  position: relative;
+  z-index: 1;
+}
+
+
+
+.facade::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 2000px;
+  margin: 0px 0px 0px 90px;
+  margin-left: -180px;
+  height: 300px; /* высота "тумана" */
+  pointer-events: none;
+  background: linear-gradient(to top, rgba(17, 16, 16, 0.901),  rgba(31, 30, 30, 0.919),rgba(28, 27, 27, 0.06));
+  z-index: 2;
+}
+
+
+.stack-second {
+  position: relative;
+  height: calc(100vh * 2); /* 2 панели */
+}
+
+.panel-second {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden; /* чтобы контент не «выпирал» */
+}
+
+.ps-1 { background: #1E1E1E; z-index: 21; margin-left: -65px; }
+.ps-2 { background: #1E1E1E; z-index: 22; padding-top: 65px;}
+
+/* Стили для внутреннего контента */
+.geolocation, .side3 {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 80px;
+  box-sizing: border-box;
+  /*margin-top: -160px;*/
+}
+
+.geolocation .left {
+  padding-bottom: 90px;
+}
+
+.geolocation .left h1 {
+  color: #fff;
+  font-size: 60px;
+  line-height: 1.05;
+  padding-top: 10px;
+  padding-left: 80px;
+  font-weight: 430;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.geolocation p {
+  color: rgba(217, 213, 213, 0.78);
+  font-size: 19px;
+  line-height: 1.27;
+  margin-top: 20px;
+  padding-left: 220px;
+}
+
+.geolocation .openap {
+  color: #ffffff;
+  font-size: 20px;
+  margin-top: 40px;
+  padding-left: 220px;
+}
+
+.geolocation img {
+  max-height: 100%;
+  object-fit: contain;
+  width: 780px;
+  height: 660px;
+  margin-left: -15px;
+}
+
+.geolocation button {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-right: 18px;
+  padding-left: 18px;
+  margin-left: 12px;
+  margin-top: -60px;
+  position: relative;
+  top: -12.5px;  
+}
+
+.location {
+  background: url("https://optim.tildacdn.one/tild6464-3337-4464-a234-633231373364/-/format/webp/64.jpg.webp") no-repeat center center;
+  background-size: cover;
+  width: 100%;
+  max-width: 1350px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 40px;
+  margin-left: 10px;
+  box-sizing: border-box;
+  color: #fff;
+}
+
+.location h1 {
+  margin-top: -20px;
+  padding-left: 90px;
+  color: #fff;
+  font-weight: 430;
+  font-size: 60px;
+  line-height: 1.05;
+  font-family: Arial, sans-serif;
+}
+
+.location i {
+  color: #d9d3d3;
+  font-size: 35px;
+  cursor: pointer; 
+  transition: all 0.3s ease;
+}
+
+.location i:hover {
+  transform: scale(1.2);
+  text-shadow: 0 4px 8px rgba(0,0,0,0.5);
+  color: #fff;
+}
+
+/*.eye-wrapper {
+  margin-top: auto;
+  display: flex;
+  gap: 15px;
+}
+
+.eye-wrapper div {
+  position: relative;
+}
+
+.eye-wrapper div::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-10px);
+  background: rgba(0,0,0,0.75);
+  color: #fff;
+  font-size: 14px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.eye-wrapper div::before {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 6px;
+  border-style: solid;
+  border-color: transparent transparent rgba(0,0,0,0.75) transparent;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.eye-wrapper div:hover::after,
+.eye-wrapper div:hover::before {
+  opacity: 1;
+  transform: translateX(-50%) translateY(-5px);
+} */
+
+.eye-wrapper div {
+  position: absolute;
+  display: inline-block;
+  color: #ffffff;
+}
+
+.eye-wrapper div::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 100%;  
+  left: 50%;
+  transform: translateX(-50%) translateY(-10px);
+  background: rgba(0,0,0,0.75);
+  color: #ffffff;
+  font-size: 14px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.eye-wrapper div::before {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 6px;
+  border-style: solid;
+  border-color: transparent transparent rgba(0,0,0,0.75) transparent;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.eye-wrapper div:hover::after,
+.eye-wrapper div:hover::before {
+  opacity: 1;
+  transform: translateX(-50%) translateY(-5px);
+}
+
+
+.door1 {
+  position: relative;
+  top: 195px;        
+  right:1040px; 
+  font-size: 100px;        
+}
+
+.door2 {
+  position: relative;
+  top: 450px;
+  right: 740px;
+}
+
+.terrace {
+  position: relative;
+  top: 295px;
+  right: 750px;
+}
+
+.control {
+  position: relative;
+  top: 175px;
+  right: 1200px;
+}
+
+.gazebos {
+  position: relative;
+  top: 285px;
+  right: 1280px;
+}
+
+.playground {
+  position: relative;
+  top: 490px;
+  right: 1050px;
+}
+
+.BBQ {
+  position: relative;
+  top:590px;
+  right: 860px;
+}
+
+.workout {
+  position: relative;
+  top: 550px;
+  right: 300px;
+}
+
+.zone {
+  background-color:    #1E1E1E
+  ;
+  margin-top: 110px;
+  display: flex;
+}
+
+.zone h1 {
+  padding-top: 10px;
+  padding-left: 95px;
+  color: #fff;
+  font-weight: 430;
+  font-size: 58px;
+  line-height: 1.05;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.zone img {
+  padding-bottom: 0px;
+  width: 765px;
+  height: 400px;
+  padding-left: 60px;
+  padding-top: 20px;
+}
+
+.zone p {
+  padding-left: 70px;
+  color: #b0adad;
+  font-size: 18px;
+  padding-top: 30px;
+}
+
+.photocard {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 0px;
+  flex-direction: row; 
+  background-color:   #1E1E1E
+  ;
+}
+
+.photocard p {
+  color: #b0adad;
+  font-size: 18px;
+  padding-top: 25px;
+}
+
+.photocard img {
+  padding-top: 35px;
+}
+
+.BBQzone img {
+  width: 530px;
+  height: 340px;
+  padding-right: 48px;
+}
+
+.BBQzone p {
+  padding-left: 125px;
+}
+
+
+.workoutzone img {
+  width: 330px;
+  height: 290px;
+  padding-right: 48px;
+}
+
+.playgroundzone img {
+  width: 395px;
+  height: 400px;
+}
+
+.foresident {
+  display: inline-flex;
+  background-color:   #1E1E1E
+  ;
+}
+
+.foresident h1 {
+  padding-top: 10px;
+  padding-left: 95px;
+  color: #fff;
+  font-weight: 430;
+  font-size: 58px;
+  line-height: 1.05;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.foresident p {
+  padding-left: 420px;
+  padding-right: 174.7px;
+  color: #b0adad;
+  font-size: 18px;
+  padding-top: 30px;
+}
+
+.residentimg {
+  background-color:   #1E1E1E
+  ;
+}
+
+.residentimg img {
+  width: 1350px;
+  height: 650px;
+  padding-left: 90px;
+}
+
+.residentinfo {
+  background-color:    #1E1E1E
+  ;
+  margin-top: 0px;
+  display: flex;
+}
+
+.residentinfo p {
+  color: #b0adad;
+  font-size: 19px;
+  padding-top: 35px;
+  padding-left: 230px;
+  padding-right: 120px;
+}
+
+.residentinfo img {
+  margin-top: -195px;
+  margin-right: 50px;
+  width: 400px;
+  height: 405px;
+}
+
+.lobby {
+  background-color: #1E1E1E;
+  padding-top: 105px;
+  padding-bottom: 70px;
+  display: flex;
+}
+
+.lobby .left {
+  padding-left: 20px;
+  margin-right: -150px;
+}
+
+.lobby h1 {
+  margin-top: 0px;
+  padding-left: 75px;
+  color: #fff;
+  font-weight: 430;
+  font-size: 58px;
+  line-height: 1.05;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.lobby p {
+  padding-left: 220px;
+  padding-right: 17px;
+  color: #b0adad;
+  font-size: 18px;
+  padding-top: 45px;
+  padding-bottom: 45px;
+}
+
+/*.lobby img {
+  width: 715px;
+  height: 630px;
+  padding-left: 200px;
+}*/
+
+.kitchen {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 0px;
+  flex-direction: row;
+  padding-right: 0px;
+}
+
+.kitchen span img {
+  width: 200px;
+  height: 330px;
+  margin-right: -8px;
+  margin-left: 80px;
+}
+
+.kitchen img {
+  width: 360px;
+  height: 330px;
+  margin-left: 30px;
+}
+
+
+.bg-slider {
+  position: relative;
+  width: 710px;
+  height: 630px;
+  margin-left: 200px;
+  background-size: cover;
+  background-position: center;
+  transition: background-image 1s ease-in-out;
+}
+
+.bg-slider p {
+  padding-top: 670px;
+  padding-left: 0px;
+}
+
+.controls2 {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 560px;
+}
+
+.controls2 i {
+  color: #fff;
+  transition: transform 0.3s ease, color 0.3s ease;
+  font-size: 20px;
+}
+
+.controls2 button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  background: rgba(0, 0, 0, 0);
+  cursor: pointer;
+  border-radius: 5px;
+  height: 50px;
+  width: 50px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.controls2 i:hover {
+  color: #c0bebe;
+  transform: scale(1.01);
+  box-shadow: 0 4px 12px rgba(31, 31, 31, 0.2);
+}
+
+.parking {
+  display: flex;
+  padding-top: 0px;
+   background: url("https://static.tildacdn.one/tild6334-3137-4336-a162-386666326637/Group_155.jpg") 
+              no-repeat center center;
+  background-size: cover;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 1250px;
+  width: 100%;     /* вместо фиксированных 1900px */
+  max-width: 1900px; 
+}
+
+.parking .left h1 {
+  padding-left: 95px;
+  color: #fff;
+  font-weight: 430;
+  font-size: 58px;
+  line-height: 1.05;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-bottom: 10px;
+}
+
+.parking .left p {
+  padding-left: 220px;
+  padding-right: 17px;
+  color: #b0adad;
+  font-size: 18px;
+  margin-bottom: 750px;
+}
+
+.parking .right img {
+  width: 505px;
+  height: 350px;
+  padding-right: 100px;
+  padding-bottom: 0px;
+}
+
+.parking .right h2 {
+  padding-left: 0px;
+  color: #fff;
+  font-weight: 430;
+  font-size: 45px;
+  line-height: 1.05;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-bottom: 10px;
+}
+
+.parking .right p {
+  padding-left: 0px;
+  padding-right: 0px;
+  color: #b0adad;
+  font-size: 18px;
+  margin-bottom: 500px;
+}
+
+
+.safety {
+  display: flex;
+  background-color:  #1E1E1E;
+  padding-top: 20px;
+}
+
+.safety h2 {
+  color: #fff;
+  font-weight: 430;
+  font-size: 42px;
+  line-height: 1.05;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-bottom: 10px;
+  padding-left: 90px;
+}
+
+.chips {
+  display: flex;
+  padding-top: 250px;
+   background: url("https://optim.tildacdn.one/tild3732-3939-4435-b164-666562313431/-/resize/882x/-/format/webp/_1.png.webp") 
+              no-repeat center center;
+  background-size: contain;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 690px;
+  width: 575px; 
+  margin-left: 100px;
+}
+
+.chips p {
+  font-size: 20px;
+  padding-bottom: 750px;
+  padding-left: 140px;
+  font-weight: 370;
+  line-height: 1.15;
+}
+
+.safety .right {
+  margin-left: -25px;
+  margin-top: -20px;
+}
+
+.fingerprint {
+  display: flex;
+  padding-top: 0px;
+   background: url("https://optim.tildacdn.one/tild6239-3036-4461-b761-303466666634/-/format/webp/Group_146.jpg.webp") 
+              no-repeat center center;
+  background-size: contain;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 700px;
+  width: 710px; 
+  margin-left: 60px;
+}
+
+.fingerprint p {
+  color: #1E1E1E;
+  font-size: 20px;
+  font-weight: 370;
+  line-height: 1.15;
+  padding-bottom: 590px;
+  padding-left: 25px;
+}
+
+
+.kkp {
+  display: flex;
+  padding-top: 0px;
+   background: url("https://optim.tildacdn.one/tild3163-3230-4666-b130-633530613966/-/format/webp/_2.jpg.webp") 
+              no-repeat center center;
+  background-size: contain;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 400px;
+  width: 710px; 
+  margin-left: 60px;
+}
+
+.kkp p {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 370;
+  line-height: 1.15;
+  padding-bottom: 250px;
+  padding-left: 25px;
+}
+
+.one {
+  padding-right: 100px;
+}
+
+.one h1 {
+  color: #fff;
+  font-weight: 430;
+  font-size: 58px;
+  line-height: 1.05;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-bottom: 450px;
+}
+
+.one img {
+  width: 685px;
+  height: 430px;
+  position: relative;
+  left: -550px;
+  bottom: -160px;
+}
+
+.two  h2 {
+  color: #fff;
+  font-weight: 430;
+  font-size: 40px;
+  line-height: 1.05;
+  font-family: Arial, Helvetica, sans-serif;
+  position: relative;
+  right: 735px;
+  bottom: 240px;
+}
+
+.two p {
+  color: #b0adad;
+  font-size: 18px;
+  position: relative;
+  right: 1170px;
+  bottom: 130px;
+}
+
+.two img {
+  width: 685px;
+  height: 430px;
+  position: relative;
+  right: 1510px;
+  bottom: -160px;
+}
+
+.three h2 {
+  color: #fff;
+  font-weight: 430;
+  font-size: 40px;
+  line-height: 1.05;
+  font-family: Arial, Helvetica, sans-serif;
+  position: relative;
+  right: 1575px;
+  bottom: 220px;
+}
+
+.three img {
+  width: 690px;
+  height: 470px;
+  position: relative;
+  right: 2045px;
+  bottom: -130px;
+}
+
+.four p {
+  color: #fff;
+  font-size: 19px;
+  position: relative;
+  right: 2245px;
+  bottom: 240px;
+}
+
+.four img {
+  width: 730px;
+  height: 520px;
+  position: relative;
+  right: 2785px;
+  bottom: -105px;
+}
+
+.five {
+  display: flex;
+   background: url("https://optim.tildacdn.one/tild6262-3565-4536-a635-613334323663/-/format/webp/_01__2_2.jpg.webp") 
+              no-repeat center center;
+  background-size: contain;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 640px;
+  width: 575px; 
+  position: relative;
+  right: 2900px;
+  bottom: 0px;
+  
+}
+
+.five h2 {
+  color: #fff;
+  font-weight: 430;
+  font-size: 40px;
+  line-height: 1.05;
+  font-family: Arial, Helvetica, sans-serif;
+  position: relative;
+  right: 300px;
+  bottom: 100px;
+}
+
+.five p {
+  color:  #b0adad;
+  font-size: 19px;
+  position: relative;
+  right: 500px;
+  bottom: -70px;
+}
+
+.six {
+  padding-bottom: 300px;
+}
+
+.vertical-content .left h1 {
+  color: #fff;
+  font-weight: 430;
+  font-size: 55px;
+  line-height: 1.05;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-left: 95px;
+  padding-top: 20px;
+}
+
+.s {
+  color: #b0adad;
+  font-weight: 250;
+  font-size: 48px;
+}
+
+.vertical-content .right img {
+  width: 725px;
+  height: 550px;
+  padding-left: 710px;
+  margin-top: -2100px;
+  margin-bottom: 40px;
+}
+
+.layout button {
+  margin-left: 100px;
+  margin-top: 10px;
+  padding: 25px;
+  padding-left: 50px;
+  padding-right: 50px;
+  font-size: 20px;
+  color: rgb(50, 49, 49);
+  font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.layout button:hover {
+  background-color:  #1E1E1E
+  ;
+  color: #fff;
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(31, 31, 31, 0.2);
+}
+
+.fa-arrow-right {
+  font-size: 14px;
+}
+
+.layout p {
+  color: #b0adad;
+  font-size: 17px;
+  margin-top: -75px;
+  padding-left: 480px;
+}
+
+.rooms {
+  padding-top: 10px;
+}
+
+.rooms li {
+  color: #fff;
+  font-size: 18px;
+  list-style: none;
+  line-height: 1.6;
+  padding-right: 1015px;
+  padding-left: 60px; /* отступ слева для текста */
+  display: flex;      /* flex для разнесения текста и span */
+  justify-content: space-between;
+}
+
+.rooms li span {
+  color: #b0adad;
+  font-size: 18px;
+  text-align: right;
+  min-width: 60px;
+}
+
+
+
+
+
+.excursion {
+  display: flex;
+  padding-bottom: 100px;
+  background: url("https://static.tildacdn.one/tild3662-6137-4565-b436-636435376637/Group_156.jpg") 
+              no-repeat center center;
+  background-size: cover;
+  justify-content: space-between;
+  align-items: center;
+  height: 900px;
+  /*width: 1900px; */
+  margin-top: -760px;
+}
+
+.excursion .left {
+  width: 50%;
+  margin-bottom: 600px;
+}
+
+.excursion .left h1 {
+  display: inline-flex;
+  padding-left: 95px;
+  color: #fff;
+  font-weight: 430;
+  font-size: 58px;
+  line-height: 1.05;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: -800px;
+}
+
+.excursion .left p {
+  padding-left: 200px;
+  color: #b0adad;
+  font-size: 18px;
+  margin-top: 115px;
+}
+
+.excursion .right {
+  width: 50%;
+  margin-right: -100px;
+}
+
+.input-field {
+  font-size: 20px;
+  color: #9ca8c6;
+  padding-right: 50px;
+  background-color: #1E1E1E;
+  border: 1px solid gray; 
+  margin-bottom: 10px;
+  width: 480px;
+  height: 75px;
+  padding-left: 25px;
+  border-radius: 5px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.input-field:focus {
+  border: 1px solid gray; /* серая рамка при клике */
+}
+
+.input-field::placeholder {
+  color: #b0adad; /* меняем цвет подсказки */
+}
+
+.input-field:focus::placeholder {
+  color: transparent;
+}
+
+.input-number {
+  font-size: 20px;
+  color: #9ca8c6;
+  padding-right: 50px;
+  background-color: #1E1E1E;
+  border: 1px solid gray; 
+  margin-bottom: 630px;
+  width: 480px;
+  height: 75px;
+  padding-left: 25px;
+  border-radius: 5px;
+  outline: none; /* убираем стандартный синий контур */
+  transition: border-color 0.3s;
+}
+
+.input-number:focus::placeholder {
+  color: transparent;
+}
+
+.excursion .right p {
+  padding-left: 200px;
+  color: #b0adad;
+  font-size: 18px;
+  position: relative;
+  bottom: 615px;
+  right: 195px;
+}
+
+.company {
+  display: flex;
+  height: 400px;
+}
+
+.authors {
+  flex: 1;                        /* левая половина */
+  background: url("https://optim.tildacdn.one/tild3332-3331-4230-a638-336339613265/-/format/webp/__2024-06-14__181002.png.webp") no-repeat center center;
+  background-size: cover;         /* картинка заполняет всю область */
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 620px;
+  width: 600px; 
+  position: relative;
+  left: 75px;
+  top: 50px;
+}
+
+.authors h1 {
+  color: white;                   /* текст поверх картинки */
+  text-align: left;
+  white-space: pre-line;
+  font-weight: 400;
+  font-size: 52px;
+  line-height: 1;
+  padding-right: 150px;
+  margin-bottom: 465px;          /* переносы только по <br> */
+}
+
+.right-side {
+  flex: 1;                        /* правая половина */
+  display: flex;                  /* теперь делим правую часть ещё на два блока */
+  justify-content: space-around;  /* два текста распределены по горизонтали */
+  align-items: flex-start;
+  gap: 0px;
+  padding-left: 70px;
+  margin-top: 200px;
+}
+
+.left-text h1 {
+  color: #b0adad;
+  font-size: 55px;
+  font-weight: 480;
+  margin-bottom: 15px;
+}
+
+.left-text span {
+  color: #eee8e8;
+  font-size: 19px;
+}
+
+.gos {
+  text-decoration: underline;
+}
+
+.left-text p {
+  color: #eee8e8;
+  font-size: 19px;
+  padding-top: 50px;
+}
+
+.right-text h1 {
+  flex: 1;                        /* каждый текст занимает половину правой части */
+  color: #b0adad;
+  font-size: 55px;
+  font-weight: 480;
+  margin-bottom: 15px;
+}
+
+.right-text span {
+  color: #eee8e8;
+  font-size: 19px;
+}
+
+.hundred {
+  padding-top: 25px;
+  margin-bottom: 15px;
+}
+
+
+footer {
+  background:  #1E1E1E;        /* тёмный фон */
+  color: white;            /* белый текст */
+  text-align: center;
+  margin-top: 400px;
+  margin-bottom: 45px;
+}
+
+.footer-icons {
+  display: flex;
+  justify-content: center; /* иконки в центре */
+  gap: 18px;               /* расстояние между иконками */
+  font-size: 37px;         /* размер иконок */
+  color: #908e8e;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-icons .fa-whatsapp:hover {
+  color: #bebaba;
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(31, 31, 31, 0.2);
+}
+
+.footer-icons .fa-instagram:hover {
+  color: #bebaba;
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(31, 31, 31, 0.2);
+}
+
+.footer-icons .fa-youtube:hover {
+  color: #bebaba;
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(31, 31, 31, 0.2);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between; /* три блока по горизонтали */
+  align-items: center;
+  font-size: 14px;
+  color: #908e8e;
+  font-weight: 495;
+  padding-top: 10px;
+}
+
+.footer-left {
+  text-align: left;
+  padding-left: 100px;
+}
+
+.footer-center {
+  text-align: center;
+  flex: 1; /* чтобы центр реально был в середине */
+  text-decoration: underline;
+  padding-right: 37px;
+}
+
+.footer-right {
+  text-align: right;
+  padding-right: 100px;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+
+

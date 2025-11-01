@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GREY - Приватный Жилой комплекс на юге Бишкек</title>
+<link rel="stylesheet" href="./house.css" />
+  <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+  <style>
+    body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    nav {
+      background-color: #1E1E1E;
+      align-items: center; 
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 10px 20px;
+      display: flex;
+      gap: 0px;
+      justify-content: flex-start;
+      background: transparent; /* изначально прозрачная */
+      transition: background 0.3s ease;
+      z-index: 1000;
+      display: flex;
+      gap: 38px;
+    }
+
+    nav.scrolled {
+      background: #1E1E1E; 
+      backdrop-filter: blur(5px);
+    }
+
+
+
+
+ .stack {
+    position: relative;
+    height: calc(100vh * 2);
+  }
+
+  .pan {
+    position: sticky;
+    top: 0;
+  }
+
+  .panel1 { background:#1E1E1E; z-index:1 }
+  .panel2 { background:#1E1E1E; z-index:2; padding-top: 45px; }
+
+  .content {
+    background:#1E1E1E;
+  }
+
+
+
+
+
+
+
+
+     .uc-rightscroll {
+      display: flex;
+      height: 100vh;
+      width: 100%;
+      margin-top: -90px;
+     }
+
+ .panel {
+      flex: 0 0 100vw; /* каждый блок = ширина экрана */
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+      color: #fff;
+      box-sizing: border-box;
+      background-color: #1E1E1E;
+    }
+
+    .vertical-content {
+      min-height: 100vh;
+      background: #f4f4f4;
+      display: flex;
+      background-color: #1E1E1E;
+    }    
+  </style>
+</head>
+<body>
+  <nav>
+  <div class="logo"><img src="https://static.tildacdn.one/tild3332-3137-4238-b361-396331313938/_1logo_grey_1.svg"></div>
+      <a href="#main">Про ЖК</a>
+      <a href="#content">Квартиры</a>
+      <a href="#geolocation">Расположение</a>
+      <a href="#location">Локации</a>
+      <a href="#safety">Безопасность</a>
+      <a href="#layout">Планировка</a>
+      <a href="#company">Застройщик</a>
+      <span class="nav-icons">
+      <i class="fab fa-whatsapp"></i>
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-youtube"></i>
+      </span>
+    </nav>
+
+<main id="main">
+  <div class="left">
+    <h1>Приватный<br>жилой комплекс<br>на юге Бишкека</h1>
+    <p>ЖК Grey - самый<br>конфиденциальный<br>комплекс столицы</p>
+    <p class="sdacha">Сдача объекта:<br>3 квартал 2027 года</p>
+    <button>Выбрать квартиру <i class="fa-solid fa-arrow-right"></i></button>
+    <div class="parkovka">
+    <h2>Только одна<br>квартира<br>на этаже</h2>
+    <h3>2 парковочных<br>места в подарок</h3>
+    <p>Наслаждайтесь простором и<br>горными видами в<br>макисмальной приватности.<br>Благодаря расположению<br>всего одной квартиры на<br>этаже, гарантируем вашу<br>конфиденциальность</p>
+    </div>
+  </div>
+  <div class="right">
+    <div class="image">
+    <img src="https://optim.tildacdn.one/tild3739-6532-4936-a437-613464303238/-/format/webp/_1.png.webp" alt="img">
+    </div>
+  </div>
+  </main>
+
+<div class="stack">
+<section class="pan panel1">
+<about>
+  <div class="about">
+    <img src="https://static.tildacdn.one/tild6137-3032-4436-a233-366234366231/IMG_20240618_111352_.png">
+    <h3>Всего 42<br>апартамента</h3>
+    <p>ЖК Gray включает в себя<br>3 башни до 16-ти этажей.<br>Всего в комплексе 42<br>квартиры</p>
+  </div>
+  <div class="security">
+    <img src="https://static.tildacdn.one/tild3863-3862-4663-b364-393861333530/Subtract-1.jpg">
+    <h3>Полная<br>приватность</h3>
+    <p>Отпечатки пальцев на<br>входной двери,<br>ограниченный доступ к<br>лестничным площадкам и<br>другие способы охраны<br>вашего пространства</p>
+  </div>
+  <div class="territory">
+    <img src="https://optim.tildacdn.one/tild3661-3563-4332-b533-343761313236/-/resize/608x/-/format/webp/Subtract-min.png.webp">
+    <h3>Просторная<br>территория</h3>
+    <p>Общая площадь участка<br>составляет 36 соток.<br>Застройка занимает лишь<br>30% от общей территории</p>
+  </div>
+</about>
+</section>
+
+
+<section class="pan panel2">
+<div class="side">
+ <div class="carousel" id="carousel">
+    <div class="carousel-text">
+      <h2>Круговая<br>панорама</h2>
+      <p>Наслаждайтесь потрясающими<br>видами на город и горы в<br>каждом уголке своего дома.<br>Особенность квартир -<br>панорамное остекление</p>
+    </div>
+
+    <div class="controls">
+      <button onclick="prevSlide()"><i class="fa-solid fa-arrow-left"></i></button>
+      <button onclick="nextSlide()"><i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+  </div>
+</div>
+</section>
+</div>
+
+
+<div class="content" id="content">
+<div class="free">
+  <h2>Доступные квартиры</h2>
+  <span>Подробнее<br>о квартирах</span>
+  <button><i class="fa-solid fa-arrow-right"></i></button>
+</div>
+
+
+<div class="side">
+  <div class="photo-block">
+    <img src="https://optim.tildacdn.one/tild3330-3835-4739-b862-353737626533/-/format/webp/image_18.jpg.webp" alt="Фото">
+
+    <div class="busy">
+      <i class="bi bi-lock"></i>
+    </div>
+
+    <div class="flat">Квартира<br>занята</div>
+
+    <div class="sixteen2">
+      <i class="bi bi-lock"></i>
+    </div>
+
+    <div class="fifteen2">
+      <i class="bi bi-lock"></i>
+    </div>
+
+    <div class="fourteen2">
+      <i class="bi bi-lock"></i>
+    </div>
+
+    <div class="sixteen3">
+      <i class="bi bi-lock"></i>
+    </div>
+
+
+  </div>
+</div>
+
+<div class="side2">
+<div class="facade">
+  <div class="left">
+    <h1>Создан вдохновлять<br>и охранять личное<br>пространство</h1>
+    <p>ЖК Grey в стиле<br>инимализма<br>объединяет стильный<br>дизайн, современные<br>технологии и<br>функциональность,<br>чтобы предложить<br>жильцам комфорт и<br>роскошь в идеальном<br>сочетании</p>
+    <p>Фасад из серого<br>клинкерного кирпича<br>с панорамным остеклением<br>эффектно выделяется<br>среди архитектурных<br>решений района</p>
+  </div>
+
+  <div class="right">
+    <img src="https://optim.tildacdn.one/tild3661-3835-4138-b639-643038663737/-/format/webp/61_1-min-min_2.png.webp">
+  </div>
+</div>
+</div>
+</div>
+
+
+<div class="stack-second">
+  <section class="panel-second ps-1">
+    <div class="geolocation" id="geolocation">
+      <div class="left">
+        <h1>Ваши<br>интересы<br>по соседству<br>с Grey</h1>
+        <p>ЖК Grey расположен в южной<br>части Бишкека и считается<br>одним из самых дорогих и<br>экологически благоприятных<br>за пределами центра. Здесь<br>сосредоточена элитная<br>недвижимость, парковые зоны,<br>развлекательные центры</p>
+        <p class="openap">Получить список<br>свободных квартир
+          <button><i class="fa-solid fa-arrow-right"></i></button>
+      </p>
+      </div>
+      <div class="right">
+        <img src="https://optim.tildacdn.one/tild6636-6535-4232-a435-393639336230/-/format/webp/Group_153.png.webp" alt="Grey" />
+      </div>
+    </div>
+  </section>
+
+
+  <section class="panel-second ps-2">
+    <div class="side3">
+      <div class="location" id="location">
+        <h1>Локации</h1>
+        <div class="eye-wrapper">
+          <div class="door1" data-tooltip="Вход в лобби"><i class="bi bi-eye"></i></div>
+          <div class="door2" data-tooltip="Вход в лобби"><i class="bi bi-eye"></i></div>
+          <div class="terrace" data-tooltip="Квартиры с террасами"><i class="bi bi-eye"></i></div>
+          <div class="control" data-tooltip="Контрольно пропускной пункт"><i class="bi bi-eye"></i></div>
+          <div class="gazebos" data-tooltip="Беседки"><i class="bi bi-eye"></i></div>
+          <div class="playground" data-tooltip="Детская площадка"><i class="bi bi-eye"></i></div>
+          <div class="BBQ" data-tooltip="BBQ зона"><i class="bi bi-eye"></i></div>
+          <div class="workout" data-tooltip="Workout"><i class="bi bi-eye"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<div class="zone">
+  <div class="left">
+    <h1>Зоны для тихого<br>и активного отдыха</h1>
+  </div>
+  <div class="right">
+    <img src="https://optim.tildacdn.one/tild3761-6536-4235-b736-633439613739/-/format/webp/28BKN30_1_2.jpg.webp">
+    <p>Расслабляйтесь в остекленной<br>BBQ зоне и удобных беседках</p>
+  </div>
+</div>
+<div class="photocard">
+  <div class="BBQzone">
+    <img src="https://optim.tildacdn.one/tild6265-3064-4433-a563-343361393331/-/resize/802x/-/format/webp/BBQ_01_1.jpg.webp">
+    <p>Здесь вы сможете отдохнуть<br>в компании друзей и семьи,<br>приготовиви любимые блюда</p>
+  </div>
+
+  <div class="workoutzone">
+    <img src="https://optim.tildacdn.one/tild3932-6137-4130-a237-616661663137/-/resize/522x/-/format/webp/15BK_1.jpg.webp">
+    <p>Workout<br>площадка</p>
+  </div>
+
+  <div class="playgroundzone">
+    <img src="https://optim.tildacdn.one/tild3036-3336-4666-a634-663465353433/-/resize/594x/-/format/webp/12_1_1.jpg.webp">
+    <p>Детей можно занять<br>играми и общением<br>на детской площадке</p>
+  </div>
+</div>
+
+<div class="foresident">
+  <h1>Заведения и услуги<br>для резидентов</h1>
+  <p>Коммерческие помещения на первом<br>и втором этажах предназначены для<br>ресторанов, магазинов и фитнес-<br>клубов известных брендов,<br>соответствующих предпочтениям<br>жителей жилого комплекса</p>
+</div>
+<div class="residentimg">
+  <img src="https://optim.tildacdn.one/tild6438-6366-4335-a531-306438303461/-/format/webp/_6location_grey_1.jpg.webp">
+</div>
+<div class="residentinfo">
+  <p>Эти уникальные заведения<br>станут неотъемлемой<br>частью жизни в комплексе,<br>предлагая высококлассные<br>услуги и продукты для<br>жильцов и посетителей</p>
+  <img src="https://optim.tildacdn.one/tild6165-3432-4465-b834-323761326163/-/resize/640x/-/format/webp/unsplash_06EpjZiMz_E.jpg.webp">
+  <img src="https://optim.tildacdn.one/tild6335-6631-4361-b435-313239623635/-/resize/584x/-/format/webp/unsplash_ZPWlniFuHWI.jpg.webp">
+</div>
+
+<div class="lobby">
+  <div class="left">
+    <h1>Гостеприимное<br>лобби</h1>
+    <p>Попадая внутрь лобби,<br>вас встретит консьерж.<br>Естественные материалы,<br>приятный аромат<br>вызывающий комфорт с<br>первых шагов в доме</p>
+    <div class="kitchen">
+    <span><img src="https://optim.tildacdn.one/tild6234-3666-4961-a434-376166393661/-/resize/316x/-/format/webp/Subtract.jpg.webp"></span>
+    <img src="https://optim.tildacdn.one/tild3233-3662-4330-b364-666532613162/-/resize/534x/-/format/webp/Subtract-2.png.webp">
+    </div>
+  </div>
+  
+  
+
+  <div class="bg-slider" id="bg-slider">
+    <div class="controls2">
+      <button onclick="prevBg()"><i class="fa-solid fa-arrow-left"></i></button>
+      <button onclick="nextBg()"><i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+    <p>Конференц комнаты в лобби - это комфортное и приватное<br>место для деловых встреч прямо в вашем доме</p>
+  </div>
+</div>
+
+<div class="parking">
+  <div class="left">
+    <h1>Паркинг - 84 места,<br>по 2 на каждую<br>квартиру</h1>
+    <p>Бесшумные лифты с<br>индивидуальной отделкой<br>доставят вас на нужный<br>этаж с паркинга. Попасть<br>в паркинг можно через<br>двое ворот при въезде</p>
+  </div>
+
+  <div class="right">
+    <img src="https://optim.tildacdn.one/tild6665-3566-4264-b132-306232636132/-/resize/796x/-/format/webp/Subtract_11zon.png.webp">
+      <h2>Келлеры</h2>
+      <p>На подземном этаже<br>расположены келлеры-<br>кладовые, для хранения<br>запчастей авто,<br>инструментов и<br>сезонных вещей</p>
+  </div>
+</div>
+
+
+<div class="safety" id="safety">
+  <div class="left">
+    <h2>Мы отвечаем за комфорт<br>и безопасность резидентов.<br>Поэтому, в комплекс включили<br>следующие технологии</h2>
+  <div class="chips">
+    <p>Система пропускных<br>чипов в зону лифтов<br>и лестничных групп</p>
+  </div>
+  </div>
+
+  <div class="right">
+    <div class="fingerprint">
+      <p>Двери с умным<br>замком, открываемым<br>по отпечатку пальцев</p>
+    </div>
+    <div class="kkp">
+      <p>Контрольно-<br>пропускной пункт</p>
+    </div>
+  </div>
+</div>
+
+
+  <div class="uc-rightscroll">
+    <section class="panel one">
+    <h1>Ваше персональное<br>пространство</h1>
+    <img src="https://optim.tildacdn.one/tild3634-3538-4531-b937-646232386464/-/format/webp/Subtract2.png.webp">
+    </section>
+
+  <section class="panel two">
+    <h2>Террасы с раздвижным<br>остеклением</h2>
+    <p>Предусмотрена система звукоизоляции,<br>что превращает квартиру в<br>звукоизолированную капсулу</p>
+    <img src="https://optim.tildacdn.one/tild3666-3731-4331-b230-346533353864/-/format/webp/IMG_20240618_111352_.jpg.webp">
+  </section>
+
+
+  <section class="panel three">
+    <h2>В гостинной и<br>мастер-спальне высокие<br>безрамные окна</h2>
+    <img src="https://optim.tildacdn.one/tild3030-3634-4337-b664-303638643637/-/format/webp/06___3_1_1.jpg.webp">
+  </section>
+
+  <section class="panel four">
+    <p>Панорамное остекление при высоте потолков<br>от 3,6 до 3,9 метров, в сочетании с высокими<br>дверными проемами создадут просторное и<br>светлое пространство внутри квартир</p>
+    <img src="https://optim.tildacdn.one/tild3766-3432-4439-b635-613739656232/-/format/webp/Subtract-min_4.png.webp">
+  </section>
+
+  <section class="panel five">
+    <h2>Квартиры<br>с открытой<br>террасой </h2>
+    <p>На третьем этаже расположены две<br>квартиры с террасой между башнями.<br>У резидентов этих квартир будет<br>возможность наслаждаться свежим<br>воздухом, не покидая дом</p>
+  </section>
+
+  <section class="panel six">
+    <h2>дудудуд</h2>
+  </section>
+</div>
+
+<div class="vertical-content">
+<div class="layout" id="layout">
+  <div class="left">
+    <h1>5 комнатная<br>квартира<span class="s"> 270,99 м</span></h1>
+    <button>Свободные квартиры <i class="fa-solid fa-arrow-right"></i></button>
+    <p>Возможна<br>перепланировка<br>под ваш вкус</p>
+    <ul class="rooms">
+      <li>Мастер спальня<span>34,72 м</span></li>
+      <li>Гардероб<span>5,30 м</span></li>
+      <li>Детская 1<span>19,15 м</span></li>
+      <li>Детская 2<span>21,71 м</span></li>
+      <li>Гардероб<span>3,17 м</span></li>
+      <li>Тамбур<span>6,70 м</span></li>
+      <li>Холл<span>26,34 м</span></li>
+      <li>Прачечная<span>6,26 м</span></li>
+      <li>Кабинет<span>15,30 м</span></li>
+      <li>Гостиная<span>42,76 м</span></li>
+      <li>Терраса<span>19,89 м</span></li>
+      <li>Кухня<span>38,29 м</span></li>
+      <li>Кладовая<span>6,85 м</span></li>
+      <li>4 Сан.узла<span>от 4,52 м до 9,21 м</span></li>
+    </ul>
+  </div>
+
+  <div class="right">
+    <img src="https://optim.tildacdn.one/tild6439-3261-4563-a230-383665366466/-/format/webp/Plan_renderFinal_1.jpg.webp">
+  </div>
+</div>
+</div>
+
+
+<div class="excursion">
+  <div class="left">
+    <h1>Запишитесь на<br>экскурсию по объекту</h1>
+    <p>Вы можете заказать бесплатно<br>экскурсию на ЖК Grey.<br>Мы заберем вас, проведем экскурсию<br>и доставим обратно в нужное место</p>
+  </div>
+
+  <div class="right">
+    <input type="text" placeholder="Как к вам обращаться?" class="input-field">
+    <input type="text" placeholder="+996 (000) 000-000" class="input-number">
+    <p>Мы свяжемся с вами<br>в день вашей заявки</p>
+  </div>
+</div>
+
+
+<div class="company" id="company">
+  <div class="authors">
+    <h1>Автор проекта -<br>архитектурное бюро<br>Arzy Group Architects</h1>
+  </div>
+
+
+  <div class="right-side">
+    <div class="left-text">
+      <h1>В топ-3</h1>
+      <span>Архитектурных<br>компаний Кыргызстана</span>
+      <p>Мы состоим в <span class="gos">Государственном<br>реестре строящихся объектов.</span><br>Всегда можем показать<br>Разрешение на строительство.<br>Все сделки регистрируем в<br>Государственном регистре</p>
+    </div>
+    <div class="right-text">
+      <h1>8 лет</h1>
+      <span>На строительном<br>рынке Кыргызстана</span>
+      <h1 class="hundred">100+</h1>
+      <span>Спроектированных<br>объектов</span>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-icons">
+    <i class="fab fa-whatsapp"></i>
+    <i class="fab fa-instagram"></i>
+    <i class="fab fa-youtube"></i>
+  </div>
+
+  <div class="footer-bottom">
+    <span class="footer-left">© 2024 Arzy Group Construction<br>Все права защищены</span>
+    <span class="footer-center">Политика конфиденциальности</span>
+    <span class="footer-right">Сайт разработан <span class="bold">smerchic</span></span>
+  </div>
+</footer>
+
+
+  <script>
+    window.addEventListener("scroll", function() {
+      const nav = document.querySelector("nav");
+      if (window.scrollY > 0) {
+        nav.classList.add("scrolled");
+      } else {
+        nav.classList.remove("scrolled");
+      }
+    });
+  </script>
+
+    <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <script>
+const panelWidth = 1050; // ширина панели
+const panels = document.querySelectorAll(".panel").length;
+const scrollLength = panelWidth * panels - window.innerWidth;
+
+gsap.to(".uc-rightscroll", {
+  x: -scrollLength,
+  ease: "none",
+  scrollTrigger: {
+    trigger: ".uc-rightscroll",
+    start: "top top",
+    end: "+=" + scrollLength,
+    scrub: true,
+    pin: true
+  }
+});
+
+ gsap.to(".vertical-content", {
+        yPercent: -105,
+        opacity: 1,
+        ease: "none",
+        scrollTrigger: {
+          trigger: panels[panels.length - 1], // последняя панель
+          start: "center center",
+          end: "+=100%",
+          scrub: true
+        }
+      });
+
+  </script>
+
+   <script>
+    const images = [
+      "https://static.tildacdn.one/tild6565-3261-4766-b565-633963633239/IMG_20240618_134112_.jpg",
+      "https://static.tildacdn.one/tild3936-6236-4161-a238-623436613131/image_17.jpg",
+      "https://optim.tildacdn.one/tild3231-3765-4235-b331-333438656233/-/format/webp/image_16.jpg.webp"
+    ];
+
+    let current = 0;
+    const carousel = document.getElementById("carousel");
+
+    function showSlide(index) {
+      current = (index + images.length) % images.length;
+      carousel.style.backgroundImage = `url(${images[current]})`;
+    }
+
+    function nextSlide() {
+      showSlide(current + 1);
+    }
+
+    function prevSlide() {
+      showSlide(current - 1);
+    }
+
+    // авто-прокрутка каждые 3 секунд
+    setInterval(nextSlide, 3000);
+
+    // первый показ
+    showSlide(current);
+  </script>
+
+   <script>
+    const slides2 = [
+      "https://static.tildacdn.one/tild3935-6462-4165-b564-373165636263/Subtract-1_1.jpg",
+      "https://static.tildacdn.one/tild6637-3730-4034-b764-383532383538/01__2_1.jpg",
+      "https://static.tildacdn.one/tild3038-6134-4839-b734-656136373965/02__1_5.jpg"
+    ];
+
+    let current2 = 0;
+    const bgSlider = document.getElementById("bg-slider");
+
+    function showBg(index) {
+      current2 = (index + slides2.length) % slides2.length;
+      bgSlider.style.backgroundImage = `url(${slides2[current2]})`;
+    }
+
+    function nextBg() {
+      showBg(current2 + 1);
+    }
+
+    function prevBg() {
+      showBg(current2 - 1);
+    }
+
+    // авто-смена каждые 3 секунды
+    setInterval(nextBg, 3000);
+
+    // первый показ
+    showBg(current2);
+  </script>
+
+
+
+
+<script>
+  window.addEventListener("scroll", () => {
+  let scrollTop = window.scrollY;
+
+  // Зум для правого блока (от левого края)
+  let scaleRight = 1 + scrollTop / 2500;
+  document.querySelector(".image img").style.transform = `scale(${scaleRight})`;
+});
+</script>
+
+<script>
+  window.addEventListener("scroll", () => {
+  let scrollTop = window.scrollY;
+  let scale = 0.2 + scrollTop / 2500;
+  document.querySelector(".facade").style.setProperty("--zoom", scale);
+});
+
+</script>
+</body>
+</html>
